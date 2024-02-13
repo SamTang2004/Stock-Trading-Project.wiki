@@ -25,3 +25,7 @@ In combination with this, I will also be using the MACD indicator, moving averag
 My previous program predicts stock values, which is not a long-term prediction, and does not act as a long-term action indicator.
 
 Eventually, in both methods, it would come down to me for the actual decision-making process.
+
+
+
+Edit: Updates paused due to midterm exam. Will continue updates after exam.
